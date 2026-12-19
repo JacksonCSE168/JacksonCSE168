@@ -2,11 +2,15 @@
 
 I'm a Computer Science and Engineering senior at **The Ohio State University**, specializing in Information and Computation Assurance. I graduate in **May 2027** and am looking for security engineering and threat detection roles, with a focus on cloud and AI systems.
 
-## Split the Bill · Web application security
+## CSE 3901 Final Project — Split the Bill
 
-*Ohio State team project · Ruby on Rails, Devise, SQLite · Private repository*
+*The Ohio State University · Fall 2026 · Team project · Private repository*
 
-I set up authentication with Devise and implemented trip and participant management. I tested access with three accounts to verify that only participants could view a trip and only its creator could edit it or manage members. I also fixed a UI bug that marked zero and negative expense shares as valid even though the server rejected them.
+Our team built a **Ruby on Rails** app for tracking trips and splitting shared expenses. I worked on authentication, access control and input validation.
+
+- **Authentication and permissions** — I set up Devise and built trip and participant management. Only trip members can view a trip, and only its creator can edit it or manage members.
+- **Access testing** — I checked those permissions with three accounts representing the creator, a participant and a nonmember.
+- **Expense validation** — I fixed a bug that showed a green check for zero or negative shares even though the server rejected them.
 
 ## How I investigate software behavior
 
